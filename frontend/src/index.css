@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none;
+  }
+  
+  .floating-card {
+    @apply bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-shadow duration-200 border border-slate-200 dark:border-slate-800 rounded-lg;
+  }
+}
